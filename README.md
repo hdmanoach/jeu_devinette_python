@@ -1,4 +1,4 @@
-echo "# Jeu de Devinette Python 🎮
+## Jeu de Devinette Python 🎮
 
 ## Projet : 
 https://roadmap.sh/projects/number-guessing-game
